@@ -1,0 +1,8 @@
+Asset: frontend/src/assets/images/highway-unsplash.webp
+Photograph: Two semi-trucks driving on a highway
+Photographer: Bhargav Panchal
+Source: https://unsplash.com/photos/two-semi-trucks-driving-on-a-highway-P0bVatS8Jdw
+Image: https://images.unsplash.com/photo-1766785368863-f2188a8c8b32
+License: Unsplash License, https://unsplash.com/license
+Downloaded December 4, 2026; resized by Unsplash CDN and compressed to WebP.
+The photo is an illustrative banner, not live route/weather imagery.

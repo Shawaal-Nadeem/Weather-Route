@@ -1,0 +1,16 @@
+.venv/
+node_modules/
+frontend/node_modules/
+frontend/.env*
+.env
+.env.*
+!.env.example
+!frontend/.env.example
+__pycache__/
+*.pyc
+backend/staticfiles/
+dist/
+.DS_Store
+*.tar.gz
+*.zip
+.openai/*.local.*

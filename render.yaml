@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: weather-route
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DEBUG
+        value: "false"
+

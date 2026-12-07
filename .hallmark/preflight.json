@@ -1,0 +1,1 @@
+{"scanned":"2026-12-04","findings":{"source":"User-supplied two-page assessment","framework":"React and Django required","fonts":"No existing system","palette":"No existing system"},"preserve":["assessment inputs and risk thresholds"],"introduce":["map-first workbench","Cobalt app palette","semantic risk colors"]}

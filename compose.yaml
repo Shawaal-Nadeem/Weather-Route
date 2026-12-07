@@ -1,0 +1,11 @@
+services:
+  web:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DEBUG: "false"
+      SECURE_SSL_REDIRECT: "false"
+      SECURE_HSTS_SECONDS: "0"
+      SECRET_KEY: "${SECRET_KEY:?Set SECRET_KEY in .env}"
+      ALLOWED_HOSTS: "localhost,127.0.0.1"

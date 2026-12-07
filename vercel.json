@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "django",
+  "buildCommand": "npm ci --prefix frontend && npm --prefix frontend run build",
+  "functions": {
+    "wsgi.py": {
+      "maxDuration": 180
+    }
+  }
+}
